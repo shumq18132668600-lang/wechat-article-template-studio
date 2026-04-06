@@ -1,0 +1,14 @@
+{
+  "pageBackground": "#eef5ea",
+  "cardBackground": "#ffffff",
+  "textPrimary": "#1f1f1f",
+  "textSecondary": "#5f6b63",
+  "linkColor": "#2f6fb3",
+  "borderRadiusCard": 16,
+  "spacingXs": 8,
+  "spacingSm": 12,
+  "spacingMd": 16,
+  "spacingLg": 24,
+  "spacingXl": 32,
+  "contentWidthMobile": 430
+}

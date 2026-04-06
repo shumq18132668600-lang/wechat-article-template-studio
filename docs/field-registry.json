@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "category": "string",
+    "issue": "string",
+    "date": "string",
+    "source": "string"
+  },
+  "heroBanner": {
+    "image": "image",
+    "alt": "string"
+  },
+  "introCard": {
+    "title": "string",
+    "body": "richtext"
+  },
+  "sectionDivider": {
+    "label": "string",
+    "icon": "image"
+  },
+  "singleImage": {
+    "image": "image",
+    "caption": "string"
+  },
+  "imageText": {
+    "image": "image",
+    "title": "string",
+    "body": "richtext"
+  },
+  "dualImage": {
+    "leftImage": "image",
+    "rightImage": "image",
+    "caption": "string"
+  },
+  "galleryStrip": {
+    "images": "image[]"
+  },
+  "infoCard": {
+    "title": "string",
+    "body": "richtext",
+    "image": "image"
+  },
+  "linkList": {
+    "title": "string",
+    "items": "string[]"
+  },
+  "posterBlock": {
+    "image": "image"
+  }
+}
